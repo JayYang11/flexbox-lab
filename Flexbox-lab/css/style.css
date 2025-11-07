@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: gray;
+  font-family: system-ui, sans-serif;
+  margin: 0;
+}
+
+/* makes the nav a flex container so items can be positioned */
+nav {
+  background-color: white;
+  padding: 8px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* makes destinations  flex so the links spread out horizontally */
+#destinations {
+  display: flex;
+  gap: 20px;
+}
+
+/* makes actions flex so search, sign in, and button spread out */
+#actions {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+p {
+  margin: 0;
+}
+
+/* centers everything vertically and horizontally */
+section {
+  height: 460px;
+  background-color: black;
+  color: white;
+  padding: 24px 72px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1,
+h2 {
+  text-align: center;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 32px;
+}
+
+h2 {
+  font-size: 16px;
+  margin-bottom: 0;
+}
+
+input {
+  height: 58px;
+  width: 80%;
+  max-width: 600px;
+  border-radius: 29px;
+  border: 0px;
+  padding: 0 24px;
+}
+
+/* makes the tags display in a row with gaps between them */
+#trending {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+#trending p {
+  background-color: white;
+  color: black;
+  border-radius: 50px;
+  padding: 6px 15px;
+}
+
+/* pushes buttons to opposite sides */
+#subnav {
+  padding: 32px 72px 0;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+}
+
+#subnav button {
+  border-radius: 8px;
+  padding: 10px 16px;
+  border: 1px solid black;
+  background-color: white;
+}
+
+/* makes cards wrap to next row when they dont fit */
+main {
+  background-color: white;
+  padding: 32px 72px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+nav button {
+  background-color: #ea4c89;
+  border-radius: 8px;
+  padding: 10px 16px;
+  border: 0;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.img-placeholder {
+  width: 355px;
+  height: 270px;
+  background-color: gray;
+  border-radius: 8px;
+}
+
+/* puts team name on left and likes/views on right */
+.card-footer {
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.card-footer * {
+  margin-top: 8px;
+}
+
+/* I used some help from ChatGPT to understand how flex wrap works */
